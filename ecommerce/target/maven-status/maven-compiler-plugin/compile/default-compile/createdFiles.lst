@@ -1,5 +1,4 @@
-ecommerce.class
-com\mycompany\projetoescolademusica\PianoExercicio.class
-com\mycompany\projetoescolademusica\SaxofoneExercicio.class
-com\mycompany\projetoescolademusica\InstrumentosMusicais.class
-com\mycompany\projetoescolademusica\Projetoescolademusica.class
+com\mycompany\atvddecommerce\TesteConexao.class
+com\mycompany\atvddecommerce\ConexaoBD.class
+com\mycompany\atvddecommerce\ConexaoMySQL.class
+com\mycompany\atvddecommerce\ListarProdutos.class
